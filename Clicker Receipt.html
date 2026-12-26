@@ -15,8 +15,7 @@
   --pale: #e9f3fc;
   --line: #d9e6f2;
   --muted: #7c91a8;
-  --white: #ffffff;
-  --shadow: 0 14px 40px rgba(47, 83, 120, .09);
+  --shadow: 0 14px 40px rgba(47,83,120,.09);
 }
 
 * { box-sizing: border-box; }
@@ -44,8 +43,8 @@ body {
   margin-bottom: 25px;
   border-radius: 25px;
   color: white;
-  background: linear-gradient(120deg, #233d59, #397db7 65%, #6ba9dc);
-  box-shadow: 0 18px 40px rgba(40, 92, 143, .2);
+  background: linear-gradient(120deg,#233d59,#397db7 65%,#6ba9dc);
+  box-shadow: 0 18px 40px rgba(40,92,143,.2);
 }
 
 .hero::after {
@@ -72,7 +71,7 @@ body {
 
 .hero h1 {
   margin: 17px 0 7px;
-  font-size: clamp(28px, 5vw, 43px);
+  font-size: clamp(28px,5vw,43px);
   letter-spacing: -1.5px;
 }
 
@@ -83,7 +82,7 @@ body {
 }
 
 .panel {
-  background: rgba(255,255,255,.92);
+  background: rgba(255,255,255,.94);
   border: 1px solid rgba(215,229,242,.9);
   border-radius: 20px;
   padding: 25px;
@@ -162,13 +161,12 @@ input[readonly] {
 }
 
 .item-card {
-  position: relative;
   padding: 19px;
   margin-bottom: 15px;
   border: 1px solid #dce9f5;
   border-radius: 17px;
-  background: linear-gradient(145deg, #ffffff, #f6faff);
-  box-shadow: 0 5px 18px rgba(46, 85, 124, .045);
+  background: linear-gradient(145deg,#fff,#f6faff);
+  box-shadow: 0 5px 18px rgba(46,85,124,.045);
 }
 
 .item-heading {
@@ -179,9 +177,7 @@ input[readonly] {
   gap: 12px;
 }
 
-.item-heading strong {
-  font-size: 15px;
-}
+.item-heading strong { font-size: 15px; }
 
 .item-number {
   display: flex;
@@ -207,6 +203,12 @@ input[readonly] {
 .item-grid.second {
   grid-template-columns: 1fr 1fr 1fr;
   margin-top: 12px;
+}
+
+.auto-hint {
+  color: #6685a2;
+  font-size: 11px;
+  margin-top: 6px;
 }
 
 .private-fields {
@@ -235,10 +237,7 @@ button {
   transition: transform .18s, box-shadow .18s, background .18s;
 }
 
-button:hover {
-  transform: translateY(-2px);
-}
-
+button:hover { transform: translateY(-2px); }
 button:active { transform: translateY(0); }
 
 .add-btn {
@@ -266,7 +265,7 @@ button:active { transform: translateY(0); }
 
 .primary-btn {
   color: white;
-  background: linear-gradient(110deg, #3479b4, #65a6d9);
+  background: linear-gradient(110deg,#3479b4,#65a6d9);
   box-shadow: 0 6px 16px rgba(57,125,183,.2);
 }
 
@@ -295,7 +294,7 @@ button:active { transform: translateY(0); }
 
 .summary-box.total {
   color: white;
-  background: linear-gradient(120deg, #2b5278, #4e91c8);
+  background: linear-gradient(120deg,#2b5278,#4e91c8);
   border: none;
 }
 
@@ -309,12 +308,11 @@ button:active { transform: translateY(0); }
   font-size: 25px;
   font-weight: 850;
   margin-top: 8px;
-  letter-spacing: -.5px;
 }
 
 .summary-box.total .summary-number { font-size: 30px; }
 
-/* Receipt */
+/* RECEIPT */
 #receipt {
   padding: 30px;
   border: 1px solid #dce7f1;
@@ -343,7 +341,6 @@ button:active { transform: translateY(0); }
 .receipt-header h2 {
   margin: 13px 0 5px;
   font-size: 26px;
-  letter-spacing: -.7px;
   color: #2c5f8d;
 }
 
@@ -382,7 +379,6 @@ th {
   color: #41698d;
   font-size: 11px;
   text-transform: uppercase;
-  letter-spacing: .4px;
 }
 
 td {
@@ -434,7 +430,7 @@ td {
   padding: 4px 0 20px;
 }
 
-@media(max-width: 720px) {
+@media(max-width:720px) {
   body { padding: 15px 11px 35px; }
   .hero { padding: 25px 21px; }
   .panel { padding: 18px; }
@@ -446,7 +442,7 @@ td {
 }
 
 @media print {
-  @page { size: auto; margin: 12mm; }
+  @page { margin: 12mm; }
 
   body {
     padding: 0;
@@ -476,134 +472,135 @@ td {
 <body>
 <div class="container">
 
-  <header class="hero">
-    <span class="brand-tag">HOSHINGHO • CUSTOM PRINTS</span>
-    <h1>Clicker Studio.</h1>
-    <p>Your clicker orders, pricing and receipts — all in one place.</p>
-  </header>
+<header class="hero">
+  <span class="brand-tag">HOSHINGHO • CUSTOM PRINTS</span>
+  <h1>Clicker Studio.</h1>
+  <p>Your clicker orders, pricing and receipts — all in one place.</p>
+</header>
 
-  <section class="panel no-print">
-    <div class="section-head">
-      <div class="section-icon">✦</div>
-      <div>
-        <h2>Customer Information</h2>
-        <p>Set up the order details.</p>
-      </div>
+<section class="panel no-print">
+  <div class="section-head">
+    <div class="section-icon">✦</div>
+    <div>
+      <h2>Customer Information</h2>
+      <p>Set up the order details.</p>
     </div>
-
-    <div class="two-columns">
-      <div class="field">
-        <label>BUSINESS NAME</label>
-        <input id="businessName" value="HOSHINGHO CLICKER">
-      </div>
-      <div class="field">
-        <label>CUSTOMER NAME</label>
-        <input id="customerName" placeholder="Enter customer name">
-      </div>
-    </div>
-  </section>
-
-  <section class="panel no-print">
-    <div class="section-head">
-      <div class="section-icon">▦</div>
-      <div>
-        <h2>Build Your Order</h2>
-        <p>Add clickers and customize each item.</p>
-      </div>
-    </div>
-
-    <div id="items"></div>
-
-    <button class="add-btn" type="button" onclick="addItem()">
-      ＋ Add Another Clicker
-    </button>
-  </section>
-
-  <section class="panel no-print">
-    <div class="section-head">
-      <div class="section-icon">₱</div>
-      <div>
-        <h2>Order Summary</h2>
-        <p>Live calculation of your order.</p>
-      </div>
-    </div>
-
-    <div class="summary-grid">
-      <div class="summary-box">
-        <span class="summary-label">TOTAL PIECES</span>
-        <strong class="summary-number" id="pieceCount">0</strong>
-      </div>
-      <div class="summary-box total">
-        <span class="summary-label">TOTAL ORDER PRICE</span>
-        <strong class="summary-number" id="grandTotal">₱0.00</strong>
-      </div>
-    </div>
-
-    <div class="button-row">
-      <button class="primary-btn" onclick="saveReceipt()">↓ Save Receipt PNG</button>
-      <button class="dark-btn" onclick="window.print()">▤ Print / Save PDF</button>
-      <button class="reset-btn" onclick="resetOrder()">↻ Reset Order</button>
-    </div>
-  </section>
-
-  <section class="panel">
-    <div class="section-head">
-      <div class="section-icon">▤</div>
-      <div>
-        <h2>Receipt Preview</h2>
-        <p>This is what your customer will receive.</p>
-      </div>
-    </div>
-
-    <div id="receipt">
-      <div class="receipt-header">
-        <span class="receipt-logo">HOSHINGHO</span>
-        <h2 id="receiptBusiness">HOSHINGHO CLICKER</h2>
-        <p>OFFICIAL ORDER RECEIPT</p>
-      </div>
-
-      <div class="receipt-info">
-        <div><strong>Customer:</strong> <span id="receiptCustomer">Walk-in Customer</span></div>
-        <div><strong>Date:</strong> <span id="receiptDate"></span></div>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Clicker Name / Design</th>
-              <th>Slots</th>
-              <th>Color</th>
-              <th>Qty</th>
-              <th>Price</th>
-              <th>Subtotal</th>
-            </tr>
-          </thead>
-          <tbody id="receiptRows"></tbody>
-        </table>
-      </div>
-
-      <div class="receipt-total">
-        <div>
-          <span>Total Pieces</span>
-          <strong id="receiptPieces">0</strong>
-        </div>
-        <div class="final">
-          <span>TOTAL</span>
-          <span id="receiptTotal">₱0.00</span>
-        </div>
-      </div>
-
-      <div class="receipt-footer">
-        <strong>THANK YOU FOR YOUR ORDER!</strong>
-        HOSHINGHO CLICKER • Made with care.
-      </div>
-    </div>
-  </section>
-
-  <div class="bottom-note">
-    HOSHINGHO CLICKER STUDIO • Order Management
   </div>
+
+  <div class="two-columns">
+    <div class="field">
+      <label>BUSINESS NAME</label>
+      <input id="businessName" value="HOSHINGHO CLICKER">
+    </div>
+    <div class="field">
+      <label>CUSTOMER NAME</label>
+      <input id="customerName" placeholder="Enter customer name">
+    </div>
+  </div>
+</section>
+
+<section class="panel no-print">
+  <div class="section-head">
+    <div class="section-icon">▦</div>
+    <div>
+      <h2>Build Your Order</h2>
+      <p>Type a clicker name to automatically set its slot count.</p>
+    </div>
+  </div>
+
+  <div id="items"></div>
+
+  <button class="add-btn" type="button" onclick="addItem()">
+    ＋ Add Another Clicker
+  </button>
+</section>
+
+<section class="panel no-print">
+  <div class="section-head">
+    <div class="section-icon">₱</div>
+    <div>
+      <h2>Order Summary</h2>
+      <p>Live calculation of your order.</p>
+    </div>
+  </div>
+
+  <div class="summary-grid">
+    <div class="summary-box">
+      <span class="summary-label">TOTAL PIECES</span>
+      <strong class="summary-number" id="pieceCount">0</strong>
+    </div>
+    <div class="summary-box total">
+      <span class="summary-label">TOTAL ORDER PRICE</span>
+      <strong class="summary-number" id="grandTotal">₱0.00</strong>
+    </div>
+  </div>
+
+  <div class="button-row">
+    <button class="primary-btn" onclick="saveReceipt()">↓ Save Receipt PNG</button>
+    <button class="dark-btn" onclick="window.print()">▤ Print / Save PDF</button>
+    <button class="reset-btn" onclick="resetOrder()">↻ Reset Order</button>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-head">
+    <div class="section-icon">▤</div>
+    <div>
+      <h2>Receipt Preview</h2>
+      <p>This is what your customer will receive.</p>
+    </div>
+  </div>
+
+  <div id="receipt">
+    <div class="receipt-header">
+      <span class="receipt-logo">HOSHINGHO</span>
+      <h2 id="receiptBusiness">HOSHINGHO CLICKER</h2>
+      <p>OFFICIAL ORDER RECEIPT</p>
+    </div>
+
+    <div class="receipt-info">
+      <div><strong>Customer:</strong> <span id="receiptCustomer">Walk-in Customer</span></div>
+      <div><strong>Date:</strong> <span id="receiptDate"></span></div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Clicker Name / Design</th>
+            <th>Slots</th>
+            <th>Color</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Subtotal</th>
+          </tr>
+        </thead>
+        <tbody id="receiptRows"></tbody>
+      </table>
+    </div>
+
+    <div class="receipt-total">
+      <div>
+        <span>Total Pieces</span>
+        <strong id="receiptPieces">0</strong>
+      </div>
+      <div class="final">
+        <span>TOTAL</span>
+        <span id="receiptTotal">₱0.00</span>
+      </div>
+    </div>
+
+    <div class="receipt-footer">
+      <strong>THANK YOU FOR YOUR ORDER!</strong>
+      HOSHINGHO CLICKER • Made with care.
+    </div>
+  </div>
+</section>
+
+<div class="bottom-note">
+  HOSHINGHO CLICKER STUDIO • Order Management
+</div>
+
 </div>
 
 <script>
@@ -629,14 +626,15 @@ function addItem(data = {}) {
 
   card.innerHTML = `
     <div class="item-heading">
-      <strong class="item-number">Clicker Item</strong>
+      <strong class="item-number">CLICKER ITEM</strong>
       <button class="remove-btn" type="button">Remove</button>
     </div>
 
     <div class="item-grid">
       <div class="field">
         <label>CLICKER NAME / DESIGN</label>
-        <input class="clicker-name" placeholder="e.g. Minecraft, Roblox, Name">
+        <input class="clicker-name" placeholder="e.g. Nash, Row, Hoshingho">
+        <div class="auto-hint">Letters automatically determine the slot count.</div>
       </div>
 
       <div class="field">
@@ -707,8 +705,13 @@ function addItem(data = {}) {
   });
 
   card.querySelectorAll("input, select, textarea").forEach(field => {
-    field.addEventListener("input", calculate);
-    field.addEventListener("change", calculate);
+    field.addEventListener("input", () => {
+      calculate(card, field);
+    });
+
+    field.addEventListener("change", () => {
+      calculate(card, field);
+    });
   });
 
   updateItemNumbers();
@@ -722,8 +725,7 @@ function updateItemNumbers() {
   });
 }
 
-
-function calculate() {
+function calculate(changedCard = null, changedField = null) {
   const cards = document.querySelectorAll(".item-card");
   const receiptRows = document.getElementById("receiptRows");
 
@@ -734,14 +736,15 @@ function calculate() {
 
   cards.forEach(card => {
     const name = card.querySelector(".clicker-name").value.trim();
-
-    // Count letters only (ignore spaces, numbers and symbols)
-    const letterCount = (name.match(/[a-z]/gi) || []).length;
-
     const slotsSelect = card.querySelector(".slots");
 
-    // Automatically update slots when the name has 2–9 letters
-    if (letterCount >= 2 && letterCount <= 9) {
+    // Count alphabetic letters only.
+    // Spaces, numbers and symbols are ignored.
+    const letterCount = (name.match(/[a-z]/gi) || []).length;
+
+    // Automatically set slots when typing the name.
+    // For names outside the 2–9 range, retain the previous selection.
+    if (name.length > 0 && letterCount >= 2 && letterCount <= 9) {
       slotsSelect.value = String(letterCount);
     }
 
@@ -787,7 +790,6 @@ function calculate() {
   document.getElementById("receiptTotal").textContent = peso(total);
 }
 
-
 function updateReceiptDetails() {
   const business = document.getElementById("businessName").value.trim();
   const customer = document.getElementById("customerName").value.trim();
@@ -819,10 +821,13 @@ async function saveReceipt() {
   }
 
   try {
-    const canvas = await html2canvas(document.getElementById("receipt"), {
-      scale: 2,
-      backgroundColor: "#ffffff"
-    });
+    const canvas = await html2canvas(
+      document.getElementById("receipt"),
+      {
+        scale: 2,
+        backgroundColor: "#ffffff"
+      }
+    );
 
     const link = document.createElement("a");
     link.download = "HOSHINGHO-Clicker-Receipt.png";
@@ -850,4 +855,3 @@ updateReceiptDetails();
 </script>
 </body>
 </html>
-s
