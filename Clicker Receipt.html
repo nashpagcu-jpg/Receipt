@@ -722,6 +722,7 @@ function updateItemNumbers() {
   });
 }
 
+
 function calculate() {
   const cards = document.querySelectorAll(".item-card");
   const receiptRows = document.getElementById("receiptRows");
@@ -733,10 +734,24 @@ function calculate() {
 
   cards.forEach(card => {
     const name = card.querySelector(".clicker-name").value.trim();
-    const slots = Number(card.querySelector(".slots").value);
-    const quantity = Math.max(1, Math.floor(
-      Number(card.querySelector(".quantity").value) || 1
-    ));
+
+    // Count letters only (ignore spaces, numbers and symbols)
+    const letterCount = (name.match(/[a-z]/gi) || []).length;
+
+    const slotsSelect = card.querySelector(".slots");
+
+    // Automatically update slots when the name has 2–9 letters
+    if (letterCount >= 2 && letterCount <= 9) {
+      slotsSelect.value = String(letterCount);
+    }
+
+    const slots = Number(slotsSelect.value);
+
+    const quantity = Math.max(
+      1,
+      Math.floor(Number(card.querySelector(".quantity").value) || 1)
+    );
+
     const color = card.querySelector(".color").value.trim();
 
     const unitPrice = prices[slots] || 0;
@@ -771,6 +786,7 @@ function calculate() {
   document.getElementById("receiptPieces").textContent = pieces;
   document.getElementById("receiptTotal").textContent = peso(total);
 }
+
 
 function updateReceiptDetails() {
   const business = document.getElementById("businessName").value.trim();
